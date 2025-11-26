@@ -1,0 +1,36 @@
+
+
+Check git version: git --verison 
+
+git-hub: has divided into two segment 
+    - local repo: 
+        - To initialze git into local repo use below command 
+            - git init 
+        - Configure the git using username and email use below command
+            - git config --global user.name "username" 
+            - git config --global user.email "email" 
+        - It have two segment 
+            - un-tracked/un-stage: below operations of untracked 
+                - creating a new file 
+                - modifying the file 
+                - deleting the file  
+
+            - To convert untracked/unstage operations to tracked/stage use below commands 
+                - git add file-name (for specific file track) 
+                - git add . (for all file in the repo are track)
+                - git commit -m"message"
+
+                Note: To track both "add" & "commit" commands is used 
+
+            - tracked/stage: to add cloud repo to the local repo use below commands 
+                - git remote add origin http-url 
+
+                - Push local repo to cloud repo: 
+                    -git push -u remote-name branch-name
+
+                    - "-u" upstream(sending code byte by byte to cloud repo)
+                - git pull (Used to fetch data/code from cloud repo)
+                - git clone (Used to fetch entire branch from cloud repo)
+                Note: git pull fetch only particular file but git clone fetch entire branch 
+                
+    - cloud repo 
